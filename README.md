@@ -39,6 +39,8 @@ I enjoy solving complex technical problems, building maintainable solutions, and
 
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=davidfifer&repo=davidfifer-portfolio&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&custom_title=Portfolio%20Languages)](https://github-stats-extended.vercel.app/api/top-langs/?username=davidfifer&repo=davidfifer-portfolio&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&custom_title=Portfolio%20Languages)
 
+---
+
 ### Top Repository
 
 [![Portfolio Repo](https://github-readme-stats-one.vercel.app/api/pin/?username=davidfifer&repo=davidfifer-portfolio&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true)](https://github-readme-stats-one.vercel.app/api/pin/?username=davidfifer&repo=davidfifer-portfolio&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true)

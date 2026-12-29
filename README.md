@@ -33,19 +33,15 @@ I enjoy solving complex technical problems, building maintainable solutions, and
 
 ---
 
-## Featured Project
+## GitHub Stats
 
-### Distributed Job Scheduler (Java)
+### Top Languages
 
-A distributed job scheduling application built with Java, Spring Boot, PostgreSQL, and Docker Compose.
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=davidfifer&repo=davidfifer-portfolio&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&custom_title=Portfolio%20Languages)](https://github-readme-stats.vercel.app/api/top-langs/?username=davidfifer&repo=davidfifer-portfolio&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&custom_title=Portfolio%20Languages)
 
-- Implements asynchronous job processing with multiple worker instances
-- Uses PostgreSQL-backed job persistence and transactional worker coordination
-- Handles concurrent job execution using row-level locking
-- Includes retry handling, exponential backoff, failure management, and metrics collection
-- Demonstrates backend engineering concepts including concurrency control, fault tolerance, and reliable job execution
+### Top Repository
 
-https://github.com/davidfifer/davidfifer-portfolio/tree/main/java/distributed-job-scheduler
+[![Portfolio Repo](https://github-readme-stats-one.vercel.app/api/pin/?username=davidfifer&repo=davidfifer-portfolio&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true)](https://github-readme-stats-one.vercel.app/api/pin/?username=davidfifer&repo=davidfifer-portfolio&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true)
 
 ---
 

@@ -1,58 +1,65 @@
-# Hi, I'm David Fifer  
-### Distributed Systems • Reliability Engineering • Developer Productivity
 
-I design and build reliable, scalable systems that help engineering teams ship quickly and confidently. My work spans backend development, distributed systems architecture, automation, observability, and developer‑productivity tooling, all with a focus on operational excellence.
+# Hi, I'm David Fifer
 
-I specialize in **Python**, **Java**, **distributed systems**, **observability**, **CI/CD automation**, and **platform‑level reliability engineering**. I enjoy solving complex system problems, improving resilience, and creating tools that make engineering workflows predictable, testable, and efficient.
+### Software Engineering • Backend Development • Systems & Reliability Engineering
+
+I'm a software and systems engineer with experience across backend development, distributed systems, infrastructure automation, and production operations.
+
+My background includes designing, developing, testing, deploying, and supporting Java and Python backend services and REST APIs in large-scale production environments. I've also worked extensively with infrastructure automation, CI/CD, observability, production troubleshooting, and improving the reliability of mission-critical systems.
+
+I enjoy solving complex technical problems, building maintainable solutions, and working across different technologies and engineering disciplines.
 
 ---
 
 ## About Me
- 
-- Kansas City based engineer focused on backend systems and reliability
-- Currently leveling up in **Docker** and **Kubernetes**
-- Building practical projects that showcase automation, observability, and distributed‑system design
+
+- Based in Kansas City, Missouri
+- Experience spanning software development, systems engineering, and production operations
+- Background in enterprise software, distributed systems, and healthcare SaaS environments
+- Currently building practical projects involving Terraform, Docker, backend development, and automation
 - Contact: davidfifer47@gmail.com
 
 ---
 
 ## Technical Skills
 
-- **Automation:** Automated testing, workflow automation, CI/CD
-- **Backend & Distributed Workflows:** REST APIs, microservices, async workflows, distributed pipelines, data flow validation
-- **Cloud & Infrastructure:** OCI, Terraform, CI/CD pipelines, Chef, Ansible, Linux, Docker, Jenkins
-- **Data & Storage:** MySQL, Oracle, Postgres, Redis, MongoDB, data modeling, performance tuning
-- **Distributed Systems & Reliability:** Event‑driven processing, Kafka, Flink, logs, metrics, tracing, RCA, incident response, production support
-- **Polyglot Engineering:** Python, Java, Bash, Ruby, Groovy, PowerShell, JavaScript
-- **Observability:** Zabbix, log analysis, performance diagnostics, dashboards, tracing
-- **Tools:** Git, Linux, Maven, Vim
-- **Focus Areas:** Distributed systems, CI/CD, DevOps automation, reliability, observability  
+- **Languages:** Java, Python, Bash, PowerShell, Ruby, Groovy
+- **Backend Development:** REST APIs, microservices, asynchronous processing, distributed services, system integration
+- **Databases & Messaging:** Oracle, MySQL, PostgreSQL, SQL Server, Vertica, MongoDB, Redis, RabbitMQ, SQL
+- **Cloud & Infrastructure:** Oracle Cloud Infrastructure (OCI), Terraform, Ansible, Chef, Docker, Linux
+- **CI/CD & Development:** Git, GitHub, Jenkins, automated testing, deployment automation, JUnit, pytest
+- **Observability & Reliability:** Logging, metrics, monitoring, alerting, dashboards, incident response, root-cause analysis
+- **Engineering Practices:** Technical design, code reviews, Agile, Scrum, production troubleshooting
+
+---
+
+## Featured Project
+
+### Distributed Job Scheduler (Java)
+
+A distributed job scheduling application built with Java, Spring Boot, PostgreSQL, and Docker Compose.
+
+- Implements asynchronous job processing with multiple worker instances
+- Uses PostgreSQL-backed job persistence and transactional worker coordination
+- Handles concurrent job execution using row-level locking
+- Includes retry handling, exponential backoff, failure management, and metrics collection
+- Demonstrates backend engineering concepts including concurrency control, fault tolerance, and reliable job execution
+
+https://github.com/davidfifer/davidfifer-portfolio/tree/main/java/distributed-job-scheduler
 
 ---
 
 ## Socials
 
-- [Projects Repo](https://github.com/davidfifer/davidfifer-portfolio)
-- [Portfolio Website](https://davidfifer.github.io) 
-- [LinkedIn](https://www.linkedin.com/in/david-b-fifer)
+- [GitHub](https://github.com/davidfifer)
+- https://github.com/davidfifer/davidfifer-portfolio
+- LinkedIn
 
 ---
 
-## GitHub Stats
+## What I'm Focused On
 
-### Top Languages
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=davidfifer&repo=davidfifer-portfolio&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&custom_title=Portfolio%20Languages)](https://github-readme-stats.vercel.app/api/top-langs/?username=davidfifer&repo=davidfifer-portfolio&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&custom_title=Portfolio%20Languages)
-
-### Top Repository
-
-[![Portfolio Repo](https://github-readme-stats-one.vercel.app/api/pin/?username=davidfifer&repo=davidfifer-portfolio&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true)](https://github-readme-stats-one.vercel.app/api/pin/?username=davidfifer&repo=davidfifer-portfolio&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true)
-
----
-
-## What I’m Focused On
-
-- Building scalable backend systems  
-- Improving developer tooling and automation  
-- Strengthening reliability and observability  
-- Learning containerization and orchestration  
+- Backend software development and distributed systems
+- Infrastructure automation and CI/CD
+- Production reliability and observability
+- Expanding my hands-on experience with containerization and infrastructure as code

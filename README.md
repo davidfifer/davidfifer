@@ -5,7 +5,7 @@
 
 I'm a software and systems engineer with experience across backend development, distributed systems, infrastructure automation, and production operations.
 
-My background includes designing, developing, testing, deploying, and supporting Java and Python backend services and REST APIs in large-scale production environments. I've also worked extensively with infrastructure automation, CI/CD, observability, production troubleshooting, and improving the reliability of mission-critical systems.
+My background includes designing, developing, testing, deploying, and supporting backend services and REST APIs in large-scale production environments. I've also worked extensively with infrastructure automation, CI/CD, observability, production troubleshooting, and improving the reliability of mission-critical systems.
 
 I enjoy solving complex technical problems, building maintainable solutions, and working across different technologies and engineering disciplines.
 

@@ -51,8 +51,8 @@ https://github.com/davidfifer/davidfifer-portfolio/tree/main/java/distributed-jo
 
 ## Socials
 
-- [GitHub Portfolio](https://davidfifer.github.io)
 - [LinkedIn](https://www.linkedin.com/in/david-b-fifer)
+- [GitHub Portfolio](https://davidfifer.github.io)
 
 ---
 
